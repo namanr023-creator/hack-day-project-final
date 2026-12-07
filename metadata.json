@@ -1,0 +1,6 @@
+{
+  "name": "Campus Lost & Found",
+  "description": "Semantic campus lost-and-found matcher powered by Gemini embeddings, photo analysis, and detail-aware re-ranking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

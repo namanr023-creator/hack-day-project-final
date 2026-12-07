@@ -1,11 +1,30 @@
-<div align="center">
+# Campus Lost & Found
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+AI-powered campus lost-and-found web app built with React, Express, TypeScript, and the `@google/genai` SDK.
 
-  <h1>Built with AI Studio</h2>
+## Features
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- **Text & Photo Search**: Describe a lost item in natural language and/or attach a photo. Gemini extracts a visual summary, retrieves the top candidates using `gemini-embedding-2` semantic vectors, and re-ranks them with strict detail checks (`gemini-4-hydrogen`).
+- **Search History**: Tracks recent searches as **Found** or **Not found** with click-to-revisit results.
+- **Claim Drafting & Submission**: Drafts a polite claim note for any matched item and lets you personalize and submit it to the campus desk queue.
+- **Found Items Catalog**: Browse, filter by campus location, mark items as returned, or report newly found items with optional photos.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Setup
 
-</div>
+1. Install dependencies:
+   ```bash
+   npm install
+   ```
+2. Copy `.env.example` to `.env` and add your Gemini API key:
+   ```bash
+   cp .env.example .env
+   ```
+3. Start the development server on `http://localhost:3000`:
+   ```bash
+   npm run dev
+   ```
+4. Build for production:
+   ```bash
+   npm run build
+   npm start
+   ```
